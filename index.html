@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>喵呜导图 - MeowMind  (v3.1.0)</title>
+<title>喵呜导图 - MeowMind</title>
 <meta name="description" content="MeowMind 喵呜导图 —— 轻巧、免费、无需注册的思维导图工具。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230A1526'/><path d='M8 13.5V7l5 3.6c2.6-1 5.4-1 8 0L26 7v6.5c2.3 2.2 3.5 4.9 3.5 7.5 0 5.5-4.9 9-12.5 9S4.5 26.5 4.5 21c0-2.6 1.2-5.3 3.5-7.5z' fill='%23FFB13D'/><circle cx='12.8' cy='19.2' r='1.7' fill='%230A1526'/><circle cx='19.2' cy='19.2' r='1.7' fill='%230A1526'/></svg>">
 <style>
@@ -97,6 +97,7 @@ section.sec{padding:96px 0;position:relative}
 .fact b{display:flex;align-items:center;justify-content:center;gap:clamp(4px,.7vw,9px);font-size:clamp(13px,1.7vw,19px);font-weight:800;letter-spacing:.02em;line-height:1.3;color:#173B78}
 .fact b::before{content:"";flex:none;width:clamp(5px,.72vw,8px);height:clamp(5px,.72vw,8px);border-radius:2px;background:linear-gradient(135deg,var(--amber-400),var(--amber-500));transform:rotate(45deg)}
 .fact span{font-size:clamp(10.5px,1.15vw,13.5px);line-height:1.7;color:var(--sub)}
+.fact .txt-short{display:none}
 
 /* ========== 功能特性 ========== */
 #features{background:
@@ -148,9 +149,9 @@ kbd.k{font-family:var(--mono);font-size:12.5px;font-weight:700;color:#2A3A57;bac
 /* ---------- 如何使用：子标题 ---------- */
 #howtouse section + section{margin-top:56px}
 #howtouse .sec-head{margin-bottom:26px}
-#howtouse .sec-title{display:flex;align-items:center;gap:10px;font-size:clamp(19px,2.1vw,23px);font-weight:800;line-height:1.45;color:var(--text);letter-spacing:.01em;margin:0 0 8px}
+#howtouse .sec-title{display:flex;align-items:center;gap:10px;font-size:clamp(19px,2.1vw,23px);font-weight:800;line-height:1.45;color:#ed9109;letter-spacing:.01em;margin:0 0 8px}
 #howtouse .sec-title::before{content:"";flex:none;width:5px;height:18px;border-radius:3px;background:linear-gradient(180deg,var(--amber-400),var(--amber-500))}
-#howtouse .sec-sub{font-size:14.5px;line-height:1.85;color:var(--sub)}
+#howtouse .sec-sub{font-size:14.5px;line-height:1.85;color:#c77e12;}
 
 /* ---------- 如何使用：步骤卡片 ---------- */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
@@ -229,6 +230,8 @@ html.js .rv.in{opacity:1;transform:none}
   .shot-badge .sb-top{font-size:8.5px}
   .shot-badge .sb-main{font-size:15px}
   .shot-badge .sb-ribbon{width:22px;height:44px;top:calc(100% - 18px)}
+  .fact .txt-full{display:none}
+  .fact .txt-short{display:inline}
 }
 
 /* ========== 动效偏好与打印 ========== */
@@ -274,7 +277,7 @@ html.js .rv.in{opacity:1;transform:none}
       <div class="btn-row" data-layout="row">
         <a class="btn-primary" href="release/喵呜导图.exe" download>
           <b>立即下载（window便携版）</b>
-          <i>[版本] v3.1.0 · [大小] 3.69 MB</i>
+          <i data-meta="download"></i>
         </a>
         <a class="btn-ghost" href="#features">
           先看看它能做什么
@@ -306,16 +309,16 @@ html.js .rv.in{opacity:1;transform:none}
   <div class="container">
     <div class="facts-panel rv">
       <div class="fact">
-        <b>小巧</b>
-        <span>仅3.69MB，U盘随身携带</span>
+        <b>小 巧</b>
+        <span class="fact-txt"><span class="txt-full" data-tpl="仅{sizeCompact}，U盘可随身携带"></span><span class="txt-short" data-tpl="仅{sizeCompact}"></span></span>
       </div>
       <div class="fact">
-        <b>免费</b>
-        <span>〇账号、〇会员、〇广告</span>
+        <b>免 费</b>
+        <span class="fact-txt"><span class="txt-full" data-tpl="零账号、零会员、零广告"></span><span class="txt-short" data-tpl="无需购买"></span></span>
       </div>
       <div class="fact">
-        <b>实用</b>
-        <span>操作丝滑，功能强大</span>
+        <b>实 用</b>
+        <span class="fact-txt"><span class="txt-full" data-tpl="操作丝滑，简单高效"></span><span class="txt-short" data-tpl="简单高效"></span></span>
       </div>
     </div>
   </div>
@@ -446,13 +449,13 @@ html.js .rv.in{opacity:1;transform:none}
     </div>
     <section>
       <div class="sec-head">
-        <h2 class="sec-title" id="howto-title">使用步骤</h2>
+        <h2 class="sec-title" id="howto-title">快速起步</h2>
         <p class="sec-sub reveal d1">按这四个步骤操作，分分钟就能绘制一张漂亮的思维导图。</p>
       </div>
       <div class="steps">
         <article class="step reveal">
           <h3>打开喵呜导图</h3>
-          <p>双击那只呆萌的紫黑色猫咪头像，启动《喵呜导图》程序，也可以打开一份现有的导图文件。</p>
+          <p>双击那只呆萌的紫色猫咪头像，启动《喵呜导图》程序，也可以打开一份现有的导图文件。</p>
         </article>
         <article class="step reveal d1">
           <h3>说出你的需求</h3>
@@ -460,7 +463,7 @@ html.js .rv.in{opacity:1;transform:none}
         </article>
         <article class="step reveal d2">
           <h3>拖拽微调</h3>
-          <p>不满意的地方，调尺寸、换颜色、改emoji… 拖拽鼠标+点几下的事情。或者，干脆让AI帮你干！</p>
+          <p>不满意的地方，调尺寸、换颜色、改emoji… 拖拽鼠标再点几下的事情。或者干脆让AI帮你干！</p>
         </article>
         <article class="step reveal d3">
           <h3>保存或导出</h3>
@@ -506,7 +509,7 @@ html.js .rv.in{opacity:1;transform:none}
     <h2>快速创作导图，从这一秒开始</h2>
     <a class="btn-primary" href="release/喵呜导图.exe" download>
       <b>立即下载（window便携版）</b>
-      <i>[版本] v3.1.0 · [大小] 3.69 MB</i>
+      <i data-meta="download"></i>
     </a>
   </div>
 </section>
@@ -522,6 +525,33 @@ html.js .rv.in{opacity:1;transform:none}
 </footer>
 
 <script>
+/* ===== 站点版本与安装包大小：只改这里，全页同步 ===== */
+var SITE_META = {
+  version: 'v3.1.0',
+  size: '3.69 MB'
+};
+
+(function renderMeta(){
+  var version = SITE_META.version;
+  var size = SITE_META.size;
+  var sizeCompact = size.replace(/\s+/g, '');
+
+  document.title = '喵呜导图 - MeowMind  (' + version + ')';
+
+  var nodes = document.querySelectorAll('[data-meta="download"]');
+  for (var i = 0; i < nodes.length; i++) {
+    nodes[i].textContent = '[版本] ' + version + ' · [大小] ' + size;
+  }
+
+  var tpls = document.querySelectorAll('[data-tpl]');
+  for (var j = 0; j < tpls.length; j++) {
+    tpls[j].textContent = tpls[j].getAttribute('data-tpl')
+      .replace(/\{version\}/g, version)
+      .replace(/\{size\}/g, size)
+      .replace(/\{sizeCompact\}/g, sizeCompact);
+  }
+})();
+
 document.documentElement.classList.add('js');
 (function(){
   var els=document.querySelectorAll('.rv, .reveal');
