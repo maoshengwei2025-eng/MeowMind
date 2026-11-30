@@ -1,6 +1,6 @@
 {
-  "version": "3.1.0.0",
-  "date": "2026-11-27",
+  "version": "3.1.2.0",
+  "date": "2026-11-30",
   "url": "https://raw.githubusercontent.com/maoshengwei2025-eng/MeowMind/main/release/%E5%96%B5%E5%91%9C%E5%AF%BC%E5%9B%BE.exe",
-  "description": "1. 增加了Ai功能，现在一句话就可以生成导图了；\r\n2. 优化了⌈属性面板⌋内容布局；\r\n3. 改进了若干细节。"
+  "description": "1. 增加了悬停备注图标显示摘要信息；\r\n2. 调整了'相同宽度/相同高度'判断参考节点的逻辑；\r\n3. 修复调整3级+节点大小导致下方兄弟节点堆叠的Bug；\r\n4. 改进了若干细节。"
 }
