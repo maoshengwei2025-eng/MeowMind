@@ -2,5 +2,5 @@
   "version": "3.1.4.0",
   "date": "2026-12-02",
   "url": "https://raw.githubusercontent.com/maoshengwei2025-eng/MeowMind/main/release/%E5%96%B5%E5%91%9C%E5%AF%BC%E5%9B%BE.exe",
-  "description": "1. 编辑跨行文本时增加竖向滚动条，文本不再显示在节点外面；\r\n2. 满足大屏用户需求，扩大了文本最大字号；\r\n3. 优化若干细节，以提高使用体验。"
+  "description": "1. 编辑跨行文本时增加竖向滚动条，多文本不再显示在节点外面；\r\n2. 满足大屏用户需求，扩大了文本最大字号；\r\n3. 优化若干细节，以提高使用体验。"
 }
