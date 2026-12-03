@@ -151,7 +151,7 @@ kbd.k{font-family:var(--mono);font-size:12.5px;font-weight:700;color:#2A3A57;bac
 #howtouse .sec-head{margin-bottom:26px}
 #howtouse .sec-title{display:flex;align-items:center;gap:10px;font-size:clamp(19px,2.1vw,23px);font-weight:800;line-height:1.45;color:#ed9109;letter-spacing:.01em;margin:0 0 8px}
 #howtouse .sec-title::before{content:"";flex:none;width:5px;height:18px;border-radius:3px;background:linear-gradient(180deg,var(--amber-400),var(--amber-500))}
-#howtouse .sec-sub{font-size:14.5px;line-height:1.85;color:#c77e12;}
+#howtouse .sec-sub{font-size:14.5px;line-height:1.85;color:#7e8da7;}
 
 /* ---------- 如何使用：步骤卡片 ---------- */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
@@ -160,6 +160,13 @@ kbd.k{font-family:var(--mono);font-size:12.5px;font-weight:700;color:#2A3A57;bac
 .step:hover{transform:translateY(-4px);border-color:#B9CDF6;box-shadow:0 18px 40px -14px rgba(23,51,95,.22)}
 .step h3{font-size:16px;font-weight:700;color:var(--text);margin:16px 0 8px}
 .step p{font-size:13.5px;line-height:1.8;color:var(--sub)}
+
+/* ---------- 行内提示气泡（悬停 / 点击触发） ---------- */
+.tip-hint{position:relative;color:var(--amber-600);font-weight:600;border-bottom:1px dashed currentColor;cursor:help;white-space:nowrap}
+.tip-hint::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 11px);z-index:30;width:max-content;max-width:214px;padding:9px 12px;border-radius:9px;background:var(--ink-900);color:#F2F6FF;font-size:12px;font-weight:500;line-height:1.65;letter-spacing:.01em;text-align:left;white-space:normal;box-shadow:0 12px 26px -10px rgba(5,13,28,.55);opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,4px);transition:opacity .18s,transform .18s,visibility .18s}
+.tip-hint::before{content:"";position:absolute;left:50%;bottom:calc(100% + 6px);z-index:31;width:14px;height:7px;background:var(--ink-900);clip-path:polygon(0 0,100% 0,50% 100%);opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,4px);transition:opacity .18s,transform .18s,visibility .18s}
+.tip-hint:hover::after,.tip-hint.tip-open::after{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.tip-hint:hover::before,.tip-hint.tip-open::before{opacity:1;visibility:visible;transform:translate(-50%,0)}
 
 /* ---------- 滚动显现（reveal 变体） ---------- */
 html.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.3,.8,.3,1),transform .7s cubic-bezier(.3,.8,.3,1);transition-delay:var(--rd,0s)}
@@ -460,7 +467,8 @@ html.js .rv.in{opacity:1;transform:none}
         </article>
         <article class="step reveal d1">
           <h3>说出你的需求</h3>
-          <p>点画布右下角 AI 按钮，配置好大模型连接信息，然后一句话说给 AI——「如何制作鱼香肉丝」，整张导图即刻生成。</p>
+          <p>点画布右下角 <span class="tip-hint" data-tip="首次使用，需要先配置大模型信息">AI 按钮</span>，然后一句话说给 AI——「如何制作鱼香肉丝」，整张导图即刻生成。</p>
+          <div></div>
         </article>
         <article class="step reveal d2">
           <h3>拖拽微调</h3>
@@ -561,6 +569,25 @@ document.documentElement.classList.add('js');
     entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
   },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
   for(var j=0;j<els.length;j++){io.observe(els[j])}
+})();
+/* ===== 行内提示：点击切换，点击别处或 Esc 关闭 ===== */
+(function(){
+  var tips=document.querySelectorAll('.tip-hint');
+  function closeAll(keep){
+    for(var i=0;i<tips.length;i++){if(tips[i]!==keep)tips[i].classList.remove('tip-open')}
+  }
+  for(var i=0;i<tips.length;i++){
+    (function(el){
+      el.addEventListener('click',function(e){
+        e.stopPropagation();
+        var open=!el.classList.contains('tip-open');
+        closeAll(el);
+        el.classList.toggle('tip-open',open);
+      });
+    })(tips[i]);
+  }
+  document.addEventListener('click',function(){closeAll(null)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll(null)});
 })();
 </script>
 </body>
