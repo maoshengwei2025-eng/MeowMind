@@ -1,6 +1,6 @@
 {
   "version": "3.2.5.0",
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "url": "https://raw.githubusercontent.com/maoshengwei2025-eng/MeowMind/main/release/%E5%96%B5%E5%91%9C%E5%AF%BC%E5%9B%BE.exe",
   "description": "1. 优化了上下文工程，Ai生成导图的内容更详细了；\r\n2. 配置大模型界面增加了⌈测试连接⌋按钮；\r\n3. 增强了连接大模型的能力，避免CORS预检被拦截；\r\n4. 增加了按住shift键可多次框选同级节点功能；\r\n5. 修复了上一版的若干bug。"
 }
