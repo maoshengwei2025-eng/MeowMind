@@ -1,20 +1,21 @@
 # 喵呜导图 MeowMind
 
-> 喵呜导图 —— 让你的想法像猫咪一样灵活跳跃。
+> 喵呜导图 —— 让思路更加清晰，让灵感长出枝丫。
 
-一个单文件、零外部依赖的思维导图工具。整个应用打包在一个 HTML 文件（`bundle.html`，约 1.1 MB）里，浏览器双击打开即可使用，无需安装、无需联网、数据不出本机。
+一款主打「轻・巧・快」的思维导图工具。它集成了 AI 功能，一句话就能生成思维导图；同时具备出色的编辑能力，操作简单，回归脑图本源，聚焦核心功能，可轻松绘制出美观、整洁的思维导图。
+一个单文件、零外部依赖的思维导图工具。整个应用打包在一个 HTML 文件（`bundle.html`，约 1.2 MB）里。
 
 ## 在线访问
 
 - **产品主页**：<https://maoshengwei2025-eng.github.io/MeowMind/>（功能介绍、界面截图、下载入口）
-- **应用在线版**：<https://maoshengwei2025-eng.github.io/MeowMind/bundle.html>（打开即用，可体验软件基本功能）
+- **在线版**：<https://maoshengwei2025-eng.github.io/MeowMind/bundle.html>（打开即用，可体验软件基本功能）
 
 ## 下载
 
 | 版本 | 文件 | 说明 |
 |---|---|---|
-| Windows 免安装版 | `release/喵呜导图.exe` | 约 3.8 MB，Windows 10+，双击即用、免注册、永久免费 |
-| 跨平台离线版 | `bundle.html` | 约 1.1 MB，浏览器打开即用，无需安装 |
+| Windows版 | `release/喵呜导图.exe` | 约 3.8 MB，Windows 10+，免安装、免注册、免购买 |
+| web在线版 | `bundle.html` | 约 1.2 MB，浏览器打开即用 |
 
 ## 目录结构
 
