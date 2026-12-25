@@ -2,5 +2,5 @@
   "version": "3.2.7.0",
   "date": "2026-12-25",
   "url": "https://raw.githubusercontent.com/maoshengwei2025-eng/MeowMind/main/release/%E5%96%B5%E5%91%9C%E5%AF%BC%E5%9B%BE.exe",
-  "description": "更新说明待补充"
+  "description": "1. 连接大模型修改为宿主端异步操作，更快更稳定了；\r\n2. 重写Ai助手，可以对选中节点进行局部修改了；\r\n3. 因为大模型越来越聪明了，调整了生图的系统提示词，给Ai更多的自主性；\r\n4. 优化若干细节，以提供用户体验。"
 }
