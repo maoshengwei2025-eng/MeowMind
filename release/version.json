@@ -1,6 +1,6 @@
 {
-  "version": "3.2.6.0",
-  "date": "2026-12-23",
+  "version": "3.2.7.0",
+  "date": "2026-12-25",
   "url": "https://raw.githubusercontent.com/maoshengwei2025-eng/MeowMind/main/release/%E5%96%B5%E5%91%9C%E5%AF%BC%E5%9B%BE.exe",
-  "description": "1. 调整了连接大模型的超时时间，连接有些慢的大模型不报错了；\r\n2. 修复Ai生成导图过程中无法关闭主程序的bug；\r\n3. 调整了生成导图的系统提示词，给Ai更大的自主性。"
+  "description": "1. 连接大模型修改为异步操作，更快更稳定了；\r\n2. 重写Ai助手代码，可以对选定节点进行局部修改了；\r\n3. 因为大模型越来越聪明了，本版优化了系统提示词，给Ai更大的自主性；\r\n4. 优化若干细节，以提高用户使用体验。"
 }
