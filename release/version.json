@@ -1,6 +1,6 @@
 {
-  "version": "3.2.7.0",
-  "date": "2026-12-25",
+  "version": "3.2.8.0",
+  "date": "2026-12-26",
   "url": "https://raw.githubusercontent.com/maoshengwei2025-eng/MeowMind/main/release/%E5%96%B5%E5%91%9C%E5%AF%BC%E5%9B%BE.exe",
-  "description": "1. 连接大模型修改为异步操作，提高速度和稳定性；\r\n2. 增加ops局部编辑功能，可以仅对选中节点进行修改了；\r\n3. 因为大模型越来越聪明了，调整了生图的系统提示词，给Ai更多自主性；\r\n4. 优化若干细节，以提供用户体验。"
+  "description": "1. 进一步完善⌈Ai助手⌋，Ai功能越来越好用了；\r\n2. 修正了Ai改图的增、改、删代码，并给出友好提示；\r\n3. 修复history的小Bug，Ai改图的操作可以撤销/恢复了；\r\n4. 优化若干细节，以提供用户体验。"
 }
